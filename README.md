@@ -17,17 +17,21 @@ composer require hirdeshvashishtha/laravel-audit-vault
 
 ## Quick Start
 
-Add the `Auditable` trait to your Eloquent model:
+Add the `HasAuditVault` trait to your Eloquent model:
 
 ```php
-use HirdeshVashishtha\AuditVault\Traits\Auditable;
+use HirdeshVashishtha\AuditVault\Traits\HasAuditVault;
 
 class Order extends Model
 {
-    use Auditable;
+    use HasAuditVault;
 }
 ```
 
 ## License
 
 The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
+
+## Development status
+
+The service provider references a database migrations directory that is not currently included. Review and supply the audit table migration before using this package. Console model events are skipped by default. Automated checks cover syntax, dependencies and provider loading; integration tests are still needed.
