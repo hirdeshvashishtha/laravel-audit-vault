@@ -19,7 +19,7 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php }}
-          extensions: mbstring
+          extensions: mbstring, pdo_sqlite, gd
           coverage: none
       - name: Validate Composer manifest
         run: composer validate --strict --no-check-publish
@@ -29,5 +29,9 @@ jobs:
         run: git ls-files '*.php' | xargs -r -n 1 php -l
       - name: Verify Laravel service providers can be loaded
         run: php .github/scripts/check-providers.php
+      - name: Run integration tests
+        run: php vendor/bin/pest
+      - name: Analyze PHP
+        run: php vendor/bin/phpstan analyse --no-progress
       - name: Audit dependencies
         run: composer audit --no-interaction

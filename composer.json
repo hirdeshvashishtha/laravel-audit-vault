@@ -1,7 +1,15 @@
 {
     "name": "hirdeshvashishtha/laravel-audit-vault",
     "description": "Enterprise-grade immutable Eloquent audit logging with cryptographic SHA-256 tamper detection and JSON diff tracking for Laravel.",
-    "keywords": ["laravel", "audit", "compliance", "security", "eloquent", "logging", "enterprise"],
+    "keywords": [
+        "laravel",
+        "audit",
+        "compliance",
+        "security",
+        "eloquent",
+        "logging",
+        "enterprise"
+    ],
     "license": "MIT",
     "authors": [
         {
@@ -12,8 +20,8 @@
     ],
     "require": {
         "php": "^8.2|^8.3",
-        "illuminate/database": "^10.0|^11.0",
-        "illuminate/support": "^10.0|^11.0"
+        "illuminate/database": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
     },
     "autoload": {
         "psr-4": {
@@ -28,5 +36,20 @@
         }
     },
     "minimum-stability": "stable",
-    "prefer-stable": true
+    "prefer-stable": true,
+    "require-dev": {
+        "larastan/larastan": "^3.0",
+        "orchestra/testbench": "^10.0",
+        "pestphp/pest": "^3.0"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
 }
