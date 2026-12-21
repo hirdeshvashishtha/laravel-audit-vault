@@ -7,6 +7,17 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphTo;
 use LogicException;
 
+/**
+ * @property string $id
+ * @property string $event
+ * @property string $auditable_type
+ * @property string $auditable_id
+ * @property string|null $user_id
+ * @property array<string, mixed>|null $old_values
+ * @property array<string, mixed>|null $new_values
+ * @property string|null $ip_address
+ * @property string $signature_hash
+ */
 class AuditLog extends Model
 {
     use HasUuids;
