@@ -20,8 +20,8 @@
     ],
     "require": {
         "php": "^8.2|^8.3",
-        "illuminate/database": "^10.0|^11.0",
-        "illuminate/support": "^10.0|^11.0"
+        "illuminate/database": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
     },
     "autoload": {
         "psr-4": {
@@ -39,7 +39,7 @@
     "prefer-stable": true,
     "require-dev": {
         "larastan/larastan": "^3.0",
-        "orchestra/testbench": "^9.0",
+        "orchestra/testbench": "^10.0",
         "pestphp/pest": "^3.0"
     },
     "autoload-dev": {
